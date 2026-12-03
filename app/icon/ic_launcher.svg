@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Source for app/icon/ic_launcher.png (copied to res/drawable/ic_launcher.png by prepareAapJuce via ICON in aap-juce-support.patch)
+     Render: rsvg-convert -w 756 -h 756 app/icon/ic_launcher.svg -o app/icon/ic_launcher.png -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="inGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffab00"/>
+      <stop offset="1" stop-color="#d98200"/>
+    </linearGradient>
+    <linearGradient id="outGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9fd6f7"/>
+      <stop offset="1" stop-color="#6fb4e3"/>
+    </linearGradient>
+    <!-- metallic knob face: light top-left, dark bottom-right -->
+    <radialGradient id="knobGrad" cx="0.4" cy="0.35" r="0.75" fx="0.3" fy="0.22">
+      <stop offset="0" stop-color="#f4f4f4"/>
+      <stop offset="0.5" stop-color="#a6a6a6"/>
+      <stop offset="1" stop-color="#4e4e4e"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="#2b2b2b"/>
+  <rect x="20" y="20" width="472" height="472" rx="96" fill="#212121"/>
+
+  <!-- cables (behind modules) -->
+  <g fill="none" stroke-width="9" stroke-linecap="round">
+    <path d="M108 256 C132 256 126 156 150 156" stroke="#f0a020"/>
+    <path d="M108 256 C132 256 126 308 150 308" stroke="#f0a020"/>
+    <path d="M270 156 C292 156 278 242 300 242" stroke="#9a9a9a"/>
+    <path d="M270 308 C292 308 278 242 300 242" stroke="#3a86d8"/>
+    <path d="M400 242 C414 242 412 256 426 256" stroke="#c84848"/>
+  </g>
+
+  <!-- Input -->
+  <rect x="44" y="186" width="64" height="140" rx="10" fill="url(#inGrad)"/>
+  <rect x="62" y="212" width="28" height="98" rx="5" fill="#111"/>
+  <rect x="66" y="298" width="9" height="5" rx="1" fill="#2bd96b"/>
+  <rect x="77" y="298" width="9" height="5" rx="1" fill="#2bd96b"/>
+
+  <!-- Muff Drive (grey, 3 knobs) -->
+  <rect x="150" y="104" width="120" height="104" rx="10" fill="#7b7b7b"/>
+  <rect x="162" y="117" width="66" height="10" rx="5" fill="#f2f2f2"/>
+  <g stroke-width="2.5">
+    <circle cx="180" cy="170" r="12" fill="url(#knobGrad)" stroke="#e02a2a"/>
+    <circle cx="210" cy="170" r="12" fill="url(#knobGrad)" stroke="#e02a2a"/>
+    <circle cx="240" cy="170" r="12" fill="url(#knobGrad)" stroke="#e02a2a"/>
+  </g>
+  <g stroke="#f2f2f2" stroke-width="3" stroke-linecap="round">
+    <line x1="180" y1="170" x2="180" y2="161"/>
+    <line x1="210" y1="170" x2="216" y2="163"/>
+    <line x1="240" y1="170" x2="246" y2="163"/>
+  </g>
+
+  <!-- Bass Cleaner (blue, big knob) -->
+  <rect x="150" y="240" width="120" height="136" rx="10" fill="#1662b5"/>
+  <rect x="162" y="253" width="80" height="10" rx="5" fill="#f2f2f2"/>
+  <circle cx="210" cy="316" r="27" fill="#111"/>
+  <path d="M190.9 335.1 A27 27 0 0 1 183.9 309" fill="none" stroke="#e02a2a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="210" cy="316" r="23" fill="url(#knobGrad)"/>
+  <line x1="210" y1="316" x2="192" y2="310" stroke="#f2f2f2" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Muff Tone (red, 2 knobs + type box) -->
+  <rect x="300" y="176" width="100" height="132" rx="10" fill="#a33232"/>
+  <rect x="312" y="189" width="62" height="10" rx="5" fill="#f2f2f2"/>
+  <g stroke-width="2.5">
+    <circle cx="328" cy="236" r="13" fill="url(#knobGrad)" stroke="#2ecc40"/>
+    <circle cx="372" cy="236" r="13" fill="url(#knobGrad)" stroke="#2ecc40"/>
+  </g>
+  <g stroke="#f2f2f2" stroke-width="3" stroke-linecap="round">
+    <line x1="328" y1="236" x2="328" y2="226"/>
+    <line x1="372" y1="236" x2="372" y2="226"/>
+  </g>
+  <rect x="320" y="268" width="60" height="20" rx="4" fill="none" stroke="#f2f2f2" stroke-width="3"/>
+
+  <!-- Output -->
+  <rect x="426" y="186" width="48" height="140" rx="10" fill="url(#outGrad)"/>
+  <rect x="438" y="212" width="24" height="98" rx="5" fill="#111"/>
+  <rect x="441" y="298" width="8" height="5" rx="1" fill="#2bd96b"/>
+  <rect x="451" y="298" width="8" height="5" rx="1" fill="#2bd96b"/>
+
+  <!-- ports -->
+  <g fill="#e8e8e8" stroke="#111" stroke-width="4">
+    <circle cx="108" cy="256" r="8"/>
+    <circle cx="150" cy="156" r="8"/>
+    <circle cx="270" cy="156" r="8"/>
+    <circle cx="150" cy="308" r="8"/>
+    <circle cx="270" cy="308" r="8"/>
+    <circle cx="300" cy="242" r="8"/>
+    <circle cx="400" cy="242" r="8"/>
+    <circle cx="426" cy="256" r="8"/>
+  </g>
+</svg>

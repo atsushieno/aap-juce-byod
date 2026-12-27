@@ -1,6 +1,6 @@
 # aap-juce-byod: BYOD on Android
 
-It is a port of [Chowdhury-DSP/BYOD](https://github.com/Chowdhury-DSP/BYOD) to [Audio Plugins for Android](https://github.com/atsushieno/aap-core) using [aap-juce](https://github.com/atsushieno/aap-juce).
+It is a port of [Chowdhury-DSP/BYOD](https://github.com/Chowdhury-DSP/BYOD) to [AOSP Audio Plugins](https://github.com/atsushieno/aap-core) using [aap-juce](https://github.com/atsushieno/aap-juce).
 
 We have some limitation on BYOD: selecting a BYOD preset causes parameter metadata refresh, but it is currently not working on AAP. Do not expect parameter names reflected accordingly.
 
